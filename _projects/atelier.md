@@ -1,7 +1,7 @@
 ---
 title: "Rautakausiretki"
 date: 2026-05-15
-tags: [Web, Design, Open Source]
+tags: [Data, Coding, Map, Experiment]
 short_text: "Karttaretki Satakunnan viinkinkiajan historiaan"
 back_text: "Skrollattava GeoLibre-karttaretki Satakunnan maisemiin. Karttaa vierittämällä lentää viikinkiajan haudoilta linnavuorelle, raudanvalmistuksesta asuinpaikoille."
 image: /assets/images/rautakausiretki.png
