@@ -15,4 +15,6 @@ Verkkosivustolle tuodaan tietoa yksittäisistä projekteista. Kullekin projektis
 
 ### Näin se käy
 
-[LISÄÄ KUVA]
+<img src="{{ '/assets/images/project-helper.webp' | relative_url }}"
+     alt="project-helper"
+     style="width:100%; height:auto; display:block;">
