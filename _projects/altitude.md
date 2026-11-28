@@ -2,7 +2,7 @@
 layout: project-newspaper
 title: "HTML-tekstipaja"
 date: 2026-09-01
-tags: ["Tools"]
+tags: ["Tools", "Coding"]
 short_text: "Oma HTML-sivujen WYSIWYG-pikkueditori"
 back_text: "HTML-sivujen tekstin nopeaan editointiin & visuaaalisuuden tarkistamieen."
 image: /assets/images/html-tekstipaja.webp
