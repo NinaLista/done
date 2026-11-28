@@ -1,7 +1,7 @@
 ---
 title: "PaperMind"
 date: 2026-08-28
-tags: [Tools, Design, Personal]
+tags: [Tools]
 short_text: "A minimal note space for clearer thinking."
 back_text: "Capture, connect, and explore ideas without unnecessary interface weight. This mock project shows how a card can open an internal Markdown note instead of a public application."
 card_style: type
