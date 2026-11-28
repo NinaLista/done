@@ -2,7 +2,7 @@
 layout: project-newspaper
 title: "Nopea, näppärä & nätti verkkosivu"
 date: 2026-09-05
-tags: [Tools, Web, Experiments, IT Skills]
+tags: [Coding, Experiments, Writing]
 short_text: "Kivat nettisivut ja jäsennellyt muistiot helposti (standalone html)"
 back_text: "Tietojen keräys ja jäsentely visuaaliseksi muistioksi: omaan kokoelmaan tai nettisivulle."
 image: /assets/images/vostok.webp
