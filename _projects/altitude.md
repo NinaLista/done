@@ -1,12 +1,16 @@
 ---
-title: "Altitude"
-date: 2026-07-03
-tags: [Data, Web, Open Source]
-short_text: "Turning data into clearer perspectives."
-back_text: "A data-view experiment focused on hierarchy, legibility, and making complex material feel spatial. The catalogue only needs a thumbnail and enough text to explain why it matters."
-image: /assets/images/altitude.svg
-image_position: 50% 42%
+layout: project-newspaper
+title: "HTML-tekstipaja"
+date: 2026-09-01
+tags: ["Tools"]
+short_text: "Oma HTML-sivujen WYSIWYG-pikkueditori"
+back_text: "HTML-sivujen tekstin nopeaan editointiin & visuaaalisuuden tarkistamieen."
+image: /assets/images/html-tekstipaja.webp
+image_position: 50% 50%
 card_style: image
-card_size: standard
-external_url: "https://example.com/"
+card_size: compact
 ---
+
+Standalone HTML-sivujen tekstiä pitää yleensä muokata. Se käy valmiissa editorissa, kuten VS Code. Näissä voi muuttaa rakennetta vapaasti, ja näkymän voi päivittää nopeasti. Tein silti oman pienen HTML-tekstieditorin, jolla näkee vain tekstiosiot (lohkoittain, ilman koodiosioita) ja muokattavat tekstilohkot löytyvät helposti sanahaulla. Muutokset näkee heti tekstipajan toisessa ikkunassa.
+
+![html-tekstipaja]({{ '/assets/images/html-tekstipaja.webp' | relative_url }})
