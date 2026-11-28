@@ -5,7 +5,7 @@ date: 2025-10-28
 tags: ["Tools", "Writing"]
 short_text: "Simppeli lukukalenteri aikataulutukseen."
 back_text: "Simppeli lukukalenteri aikataulutukseen. Sovittaa sivumäärät deadlineen, vapaatakin voi pitää."
-image: /assets/images/simple-reading-cal.png
+image: /assets/images/simple-reading-cal.webp
 image_position: 0% 50%
 card_style: image
 background: "#e7d4c9"
