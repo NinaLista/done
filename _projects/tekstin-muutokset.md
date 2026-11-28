@@ -1,7 +1,7 @@
 ---
 title: "Tekstin muutokset"
 date: 2026-11-28
-tags: ["Translation", "Coding", "Tools", "IT Skills"]
+tags: ["Translation", "Writing", "Coding", "Tools"]
 short_text: "Tarkastelen tekstiversioiden muutoksia"
 back_text: "Tekstiversioiden muutosten tarkastelua laskennallisesti. Linkissä mittarihakemisto."
 image: /assets/images/lingchange.webp
