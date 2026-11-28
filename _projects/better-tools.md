@@ -1,7 +1,7 @@
 ---
 title: "Better tools for brighter days"
 date: 2026-08-04
-tags: [Tools, Product, AI]
+tags: [Tools]
 short_text: "Small experiments to make everyday work feel a little more human."
 back_text: "A family of tiny utilities built around focus, clarity, and useful defaults. This card uses typography rather than an image and leaves room for a handwritten graphic accent."
 card_style: type
