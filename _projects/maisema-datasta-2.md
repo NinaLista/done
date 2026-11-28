@@ -2,7 +2,7 @@
 layout: project-newspaper
 title: "Maisema datasta 2"
 date: 2026-01-09
-tags: ["IT skills", "Coding", "3D"]
+tags: [Coding, 3D, Map, Experiments]
 short_text: "Surffaa muinaismaisemassa ja säädä vedenkorkeutta"
 back_text: "Interaktiivinen selainpohjainen 3D-visualisointi todellisesta karttadatasta. Maastoa voi tutkia, ja voi kokeilla vedenkorkeuden vaikutusta maisemaan."
 image: /assets/images/maisema-datasta-2.webp
