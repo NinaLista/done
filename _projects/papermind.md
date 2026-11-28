@@ -1,21 +1,18 @@
 ---
-title: "PaperMind"
+title: "Helper for this site"
 date: 2026-08-28
-tags: [Tools]
-short_text: "A minimal note space for clearer thinking."
-back_text: "Capture, connect, and explore ideas without unnecessary interface weight. This mock project shows how a card can open an internal Markdown note instead of a public application."
+tags: [Tools, Coding]
+short_text: "Pikkuohjelma räätälöidyn tiedoston tekoon."
+back_text: "HTML-editori, johon kirjoitan nämä jutut. Se tulostaa räätälöimäni rakenteen mukaisen md-tiedoston."
 card_style: type
 card_size: standard
 background: "#e8d8c8"
-handwritten_note: "quiet tools / clear thinking"
+handwritten_note: "code once / focus on doing stuff"
 ---
-## Why it exists
+## Miksi?
 
-This is an internal-description example. The card contains the short public version, while this page can explain the project in more detail.
+Verkkosivustolle tuodaan tietoa yksittäisistä projekteista. Kullekin projektisivulle voi tuottaa erityyppisiä kortteja ja jatkosivuja. En halunnut käyttää pohjia.  Halusin helpon ja visuaalisesti kivan apuohjelman, jossa teen valinnat, kirjoitan tekstit ja saan sivuston rakenteen mukaisen md-sisältötiedoston.  
 
-### What can go here
+### Näin se käy
 
-- context and motivation
-- screenshots or diagrams
-- what you learned
-- a public-safe description of private work
+[LISÄÄ KUVA]
