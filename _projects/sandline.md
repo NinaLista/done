@@ -1,7 +1,7 @@
 ---
 title: "Digitaalinen kirjahylly"
 date: 2026-09-01
-tags: [Books, Translation, IT Skills, Coding, Experiments, Personal, AI]
+tags: [Writing, Translation, Coding, Experiments]
 short_text: "Oikeat kirjat digihyllyyn. Yksi html-sivu."
 back_text: "Tein kirjahyllyssä valokuvatuista kirjoista selailtavan digikirjahyllyn. Toiseen hain kirjatiedot valmiista elektronisesta kirjatietokannasta."
 image: /assets/images/bookshelf2.png
