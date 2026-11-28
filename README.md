@@ -64,7 +64,7 @@ Structure
 
 ```yaml
 ---
-layout: [OPTIONAL, LEAVE OUT, IF NOT USING SPECIAL LAYOUT]
+layout: [OPTIONAL, LEAVE OUT, IF NOT USING SPECIAL LAYOUT; USE project-newspaper FOR NEWSPAPER]
 title: "My New Project"
 date: 2026-09-10
 tags: [AI, Visual, Experiments]
@@ -95,6 +95,7 @@ card_style: type
 card_size: standard
 background: "#e7d4c9"
 handwritten_note: "work in progress"
+title_style: handwritten [OPTIONAL, LEAVE OUT FOR NORMAL TEXT]
 ---
 
 ## About the project
