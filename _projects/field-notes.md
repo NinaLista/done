@@ -1,7 +1,7 @@
 ---
 title: "This page. Tämä sivusto"
 date: 2026-06-11
-tags: [IT skills, Coding, Open source, AI]
+tags: [Tools, Coding, Mobile App, Data]
 short_text: "Suunnittelin ja toteutin tämän projektisivuston. Template-repo saatavilla."
 back_text: "Rakensin Jekyll- ja GitHub Pages -pohjaisen templaten, jossa projektit lisätään Markdown-tiedostoina. Kortit tukevat kuvia, tageja, lajittelua, 3D-kääntöä sekä ulkoisia ja sisäisiä projektisivuja."
 image: /assets/images/fieldnotes.svg
