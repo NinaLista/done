@@ -1,7 +1,7 @@
 ---
 title: "Omalla kännyapilla havainnot puhumalla Exceliin"
 date: 2026-01-02
-tags: [Tools, Web App, Mobiili]
+tags: [Tools, Coding, Mobile App, Web App]
 short_text: "Kevyt selainpohjainen mobiililoki sanelujen tallentamiseen Google Sheetiin."
 back_text: "Rakenteinen lokityökalu tallentaa puhumani tekstin, aikaleiman, sijainnin, karttalinkin ja haluamani valokuvaliitteen Drive-linkkinä Google Sheetsin sarakkeisiin. 1 sanelu = 1 rivi."
 image: /assets/images/saneluloki.webp
