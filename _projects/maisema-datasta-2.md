@@ -18,7 +18,7 @@ Interaktiivinen muinainen 3D-rantamaisema aidoista karttapohjista. Vedenkorkeutt
 
 [Avaa interaktiivinen 3D-maisema HARJAVALTA](https://thriving-gumption-537345.netlify.app)
 
-[Avaa interaktiivinen 3D-maisema HARJAVALTA KAUNISMÄKI YÖTAIVAS] (https://stunning-torrone-0fbf05.netlify.app)
+[Avaa interaktiivinen 3D-maisema HARJAVALTA KAUNISMÄKI YÖTAIVAS](https://stunning-torrone-0fbf05.netlify.app)
 
 Jatkoa aiemmalle MML-korkeusmalliin ja Blender-visualisointiin perustuvalle maisema datasta -projektille. Rakensin interaktiivisia 3D-maisemia, joita voi tarkastella selaimessa eri suunnista ja etäisyyksiltä ja jossa voi kulkea. Muinaisen merenpinnan korkeutta voi säätää ja tutkia sen vaikutusta maastoon. Harjavallan toisessa mallissa GLARE-mallinnuksen sovittelua, muokattu harjoitus datankäsittelyyn.
 
