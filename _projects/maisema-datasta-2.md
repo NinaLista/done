@@ -16,6 +16,15 @@ Interaktiivinen muinainen 3D-rantamaisema aidoista karttapohjista. Vedenkorkeutt
 
 ![Muinaisen merenpinnan korkeuden säätely]({{ '/assets/images/datakartta2.webp' | relative_url }})
 
-[Avaa interaktiivinen 3D-maisema](https://silly-eclair-280602.netlify.app/)
+[Avaa interaktiivinen 3D-maisema HARJAVALTA](https://thriving-gumption-537345.netlify.app)
 
-Jatkoa aiemmalle MML-korkeusmalliin ja Blender-visualisointiin perustuvalle maisema datasta -projektille. Kotasaarensuon alueen maastosta rakensin interaktiivisen 3D-maiseman, jota voi tarkastella selaimessa eri suunnista ja etäisyyksiltä ja jossa voi kulkea. Muinaiseman merenpinnan korkeutta voi säätää ja tutkia sen vaikutusta maastoon, jokea voi säätää erikseen. Visualisointi hahmottelee alueen mahdollista maisemaa noin 2000 eaa. pohjallaan aito karttadata (korkeudet, kalliperä ja maalajit) ja vedenpinnan säätö sen mukaan, mutta tekninen harjoitus ei väitä tarkkaa historiallista rekonstruktiota. Lähdelista projektissa.
+[Avaa interaktiivinen 3D-maisema HARJAVALTA KAUNISMÄKI YÖTAIVAS] (https://stunning-torrone-0fbf05.netlify.app)
+
+Jatkoa aiemmalle MML-korkeusmalliin ja Blender-visualisointiin perustuvalle maisema datasta -projektille. Rakensin interaktiivisia 3D-maisemia, joita voi tarkastella selaimessa eri suunnista ja etäisyyksiltä ja jossa voi kulkea. Muinaisen merenpinnan korkeutta voi säätää ja tutkia sen vaikutusta maastoon. Harjavallan toisessa mallissa GLARE-mallinnuksen sovittelua, muokattu harjoitus datankäsittelyyn.
+
+[Avaa interaktiivinen 3D-maisema KIRKKOKANGAS](https://delicate-naiad-0ddd73.netlify.app)
+
+[Avaa interaktiivinen 3D-maisema KOTASAARI](https://silly-eclair-280602.netlify.app/)
+
+Kotasaari  
+v1 jokea voi säätää erikseen. Visualisointi hahmottelee alueen mahdollista maisemaa noin 2000 eaa. pohjallaan aito karttadata (korkeudet, kalliperä ja maalajit) ja vedenpinnan säätö sen mukaan, mutta tekninen harjoitus ei väitä tarkkaa historiallista rekonstruktiota. Lähdelista projektissa.
